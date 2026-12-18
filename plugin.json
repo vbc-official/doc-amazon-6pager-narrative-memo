@@ -1,0 +1,17 @@
+{
+  "name": "doc-amazon-6pager-narrative-memo",
+  "displayName": "Writing Data-Rich Narrative 6-Pager Decision Memos (Viết Narrative Memo 6 trang giàu dữ liệu theo chuẩn Amazon)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-amazon-6pager-narrative-memo",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Data-Rich Narrative 6-Pager Decision Memos | Viết Narrative Memo 6 trang giàu dữ liệu theo chuẩn Amazon - Soạn thảo bản ghi nhớ quyết định 6 trang giàu dữ liệu theo mô hình",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-amazon-6pager-narrative-memo (Viết Narrative Memo 6 trang giàu dữ liệu theo chuẩn Amazon) to my current task",
+    "Validate inputs and checklist for doc-amazon-6pager-narrative-memo"
+  ]
+}
